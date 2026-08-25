@@ -87,6 +87,8 @@ High-level view of overall business performance.
 ### 2️⃣ Store & Product Performance
 Focus on products, brands, stores, and geography.
 
+<img width="1295" height="725" alt="Image" src="https://github.com/user-attachments/assets/565e1626-1c8c-473f-a8ce-1540ea977feb" />
+
 **KPIs:** Total Net Sales · Total Profit · Total Quantity Sold · Average Customer Rating · Total Orders
 
 **Visuals:** Top 10 products by net sales, sales by category, sales by brand, store performance, regional/province sales
