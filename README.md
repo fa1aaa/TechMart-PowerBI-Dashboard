@@ -76,6 +76,8 @@ Key business KPIs calculated with DAX, including:
 ### 1️⃣ Executive Sales Overview
 High-level view of overall business performance.
 
+<img width="1288" height="718" alt="Image" src="https://github.com/user-attachments/assets/b44eece6-4301-4148-93de-98da5add80d5" />
+
 **KPIs:** Total Net Sales · Total Profit · Profit Margin % · Total Orders · Average Order Value
 
 **Visuals:** Yearly sales & profit trend, monthly sales trend, sales by payment method, sales by product category, sales by order type, YoY growth
