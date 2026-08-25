@@ -89,7 +89,7 @@ Focus on products, brands, stores, and geography.
 
 <img width="1295" height="725" alt="Image" src="https://github.com/user-attachments/assets/565e1626-1c8c-473f-a8ce-1540ea977feb" />
 
-**KPIs:** Total Net Sales · Total Profit · Total Quantity Sold · Average Customer Rating · Total Orders
+**KPIs:** Total Net Sales · Total Quantity Sold · Average Unit Price · YoY Growth %
 
 **Visuals:** Top 10 products by net sales, sales by category, sales by brand, store performance, regional/province sales
 
@@ -111,7 +111,7 @@ Focus on regions, employees, channels, and order status.
 
 <img width="1291" height="722" alt="Image" src="https://github.com/user-attachments/assets/222c8da8-c385-4b37-ac2d-8aac1783d3d6" />
 
-**KPIs:** Total Net Sales · Total Profit · YoY Growth % · Total Orders · Total Customers
+**KPIs:** Total Gross Sales · YTD Sales · YoY Growth % · Previous Years Sales · QTD Sales 
 
 **Visuals:** Regional sales performance, sales by order type, top employees, order status distribution, warranty/brand analysis, regional growth trend
 
