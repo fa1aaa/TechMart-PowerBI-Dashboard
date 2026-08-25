@@ -78,7 +78,7 @@ High-level view of overall business performance.
 
 <img width="1288" height="718" alt="Image" src="https://github.com/user-attachments/assets/b44eece6-4301-4148-93de-98da5add80d5" />
 
-**KPIs:** Total Net Sales · Total Profit · Profit Margin % · Total Orders · Average Order Value
+**KPIs:** Total Net Sales · Total Profit · Total Orders · Total Tax
 
 **Visuals:** Yearly sales & profit trend, monthly sales trend, sales by payment method, sales by product category, sales by order type, YoY growth
 
@@ -98,6 +98,8 @@ Focus on products, brands, stores, and geography.
 ### 3️⃣ Customer & Operational Insights
 Focus on customer behavior and operations.
 
+<img width="1290" height="718" alt="Image" src="https://github.com/user-attachments/assets/d7576e8d-c48b-4111-aa28-e0bffdf4bb81" />
+
 **KPIs:** Total Customers · Average Customer Rating · Average Processing Time · Average Delivery Time · Total Discount
 
 **Visuals:** Membership analysis, rating by category, delivery time vs. rating, promotion performance, supplier performance
@@ -106,6 +108,8 @@ Focus on customer behavior and operations.
 
 ### 4️⃣ Regional Growth, Workforce & Channel Performance
 Focus on regions, employees, channels, and order status.
+
+<img width="1291" height="722" alt="Image" src="https://github.com/user-attachments/assets/222c8da8-c385-4b37-ac2d-8aac1783d3d6" />
 
 **KPIs:** Total Net Sales · Total Profit · YoY Growth % · Total Orders · Total Customers
 
