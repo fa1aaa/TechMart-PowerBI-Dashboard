@@ -1,4 +1,4 @@
-**TechMart Sales & Business Intelligence Dashboard**
+## TechMart Sales & Business Intelligence Dashboard
 
 An interactive Power BI dashboard built to transform raw retail sales data into actionable business insights developed as part of the **AtomCamp Data Analytics Bootcamp**.
 
